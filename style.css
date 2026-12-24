@@ -94,7 +94,7 @@ h2 { font-size: clamp(28px,3vw,44px); letter-spacing: -.04em }
 small, .info, .meta { font-size: 13px; color: #acb4c2; font-weight: 450; letter-spacing: .06em }
 h2 small { color: var(--gold); vertical-align: top; margin-left: 4px }
 .sectionHead a, .info a { color: var(--gold); font-size: 15px }
-.filters { gap: 8px; margin: 30px 0 }
+.filters { flex-wrap: wrap; gap: 8px; margin: 30px 0 }
 .filters button, input { padding: 11px 19px; font-size: 14px; border: 1px solid var(--line); border-radius: 24px }
 .filters button[aria-pressed=true] { color: #131821; background: var(--paper) }
 input { margin-left: auto; background: #191d24; width: 238px }

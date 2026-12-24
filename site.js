@@ -12,7 +12,8 @@ const number = value => String(value).padStart(2, "0");
 const features = [
   ["灯塔来信", "从空白画布出发，亲手完成一支有声短片。", "final", "start", "coast"],
   ["一景两镜", "在第二秒切入近景，让钟声跨过剪切点。", "twoShots", "cut", "closeup"],
-  ["竖屏取景", "把横版短片装进手机屏幕，为光束保留空间。", "portrait", "vertical", "portrait"]
+  ["竖屏取景", "把横版短片装进手机屏幕，为光束保留空间。", "portrait", "vertical", "portrait"],
+  ["回信", "把一篇微小说改成六个镜头，剪出 24 秒有声短片。", "reply", "novel", "reply6"]
 ];
 let slide = 0;
 let current = -1;
@@ -108,7 +109,8 @@ const cardObserver = new IntersectionObserver(entries => {
 });
 const covers = ["welcome", "menu", "flow", "audio", "range", "motion", "object", "monitor", "final", "installed",
   "sequence", "closeup", "sound", "portrait", "coast", "route", "mix", "preview",
-  "fourShots", "arrival", "speakers", "lin", "exportFilm", "both"];
+  "fourShots", "arrival", "speakers", "lin", "exportFilm", "both",
+  "reply1", "reply2", "reply3", "replyBoard", "reply6", "reply4", "reply5", "reply6"];
 const cards = articles.map((article, index) => {
   const label = number(index + 1);
   const title = article.querySelector("h1").textContent;
@@ -131,7 +133,7 @@ const cards = articles.map((article, index) => {
 function filterCourses() {
   const term = search.value.toLowerCase().trim();
   cards.forEach((card, index) => {
-    const scope = index < 10 ? 1 : index < 18 ? 2 : 3;
+    const scope = [10, 18, 24, articles.length].findIndex(end => index < end) + 1;
     card.hidden = (category !== 0 && category !== scope) || !articles[index].textContent.toLowerCase().includes(term);
   });
   $("#empty").hidden = cards.some(card => !card.hidden);

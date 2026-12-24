@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#101318">
-  <meta name="description" content="WangCai 创作学院 · 用 24 节图文课、13 段中文字幕实录和可下载项目，练习短片剪辑与真人视频白模预演。">
+  <meta name="description" content="WangCai 创作学院 · 用 32 节图文课、13 段中文字幕实录和可下载项目，练习小说改编、剧本创作、真人白模预演和短片剪辑。">
   <title>灯塔来信 · WangCai 创作学院</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="site.js?v=24" defer></script>
+  <link rel="stylesheet" href="style.css?v=32">
+  <script src="site.js?v=32" defer></script>
 </head>
 <body>
   <header>
@@ -38,15 +38,15 @@
       </div>
       <div class="controls">
         <button id="freeze" aria-label="暂停背景动画">Ⅱ</button>
-        <span id="slideNo">01</span><div id="dots"></div><span>03</span>
+        <span id="slideNo">01</span><div id="dots"></div><span>04</span>
         <a href="#courses" class="down">探索课程　↓</a>
         <div class="arrows"><button id="prev" aria-label="上一部样片">←</button><button id="next" aria-label="下一部样片">→</button></div>
       </div>
     </section>
     <section id="courses" class="wrap">
-      <div class="sectionHead"><h2>课程目录 <small>24</small></h2><a id="continueReading" hidden></a></div>
+      <div class="sectionHead"><h2>课程目录 <small>32</small></h2><a id="continueReading" hidden></a></div>
       <div class="filters">
-        <button aria-pressed="true">全部</button><button aria-pressed="false">入门实录</button><button aria-pressed="false">进阶工作坊</button><button aria-pressed="false">真人白模</button>
+        <button aria-pressed="true">全部</button><button aria-pressed="false">入门实录</button><button aria-pressed="false">进阶工作坊</button><button aria-pressed="false">真人白模</button><button aria-pressed="false">小说到成片</button>
         <input type="search" placeholder="搜索课程或操作" aria-label="搜索课程或操作">
       </div>
       <div id="grid"></div>
@@ -55,6 +55,10 @@
     <section id="resources" class="wrap">
       <div class="sectionHead"><h2>练习素材</h2><a href="https://github.com/soapboss/WangCai-Videos-Tutorial/archive/refs/heads/main.zip">整套下载 ↓</a></div>
       <div id="files">
+        <a download href="practice/replyKit.zip">回信 · 跟剪包 <small>ZIP</small></a>
+        <a download href="practice/replyShots.csv">回信 · 分镜表 <small>CSV</small></a>
+        <a download href="practice/rough.mp4">回信 · 无声粗剪 <small>MP4</small></a>
+        <a download href="practice/reply.mp4">回信 · 成片 <small>MP4</small></a>
         <a download href="practice/ferry.zip">末班船项目 <small>ZIP</small></a>
         <a download href="practice/ferry.mp4">白模四镜 <small>MP4</small></a>
         <a download href="practice/ferryShots.csv">现场拍摄表 <small>CSV</small></a>
@@ -607,6 +611,289 @@
 <li><strong>台词太赶</strong>　按真人读词长度重排镜头。保留句末的反应时间，重新记录总时长。</li>
 </ul>
 <p>最后交付一版有声短片、一版白模和填好条次的镜头表。请第一次看的人回答「周远还要走吗」，再问他从哪一镜看出来。</p>
+</article>
+<article id="novel" hidden>
+<h1>读小说，选出值得拍的那一刻</h1>
+<p><a href="practice/reply.mp4">先看《回信》成片 · 24 秒</a></p>
+<p>这是一部用字幕讲述的动态插画短片。先关掉声音看一遍。你在哪一秒知道父亲平安了？再打开声音，看自己的判断有没有提前。</p>
+<h3>原创微小说《回信》</h3>
+<p>父亲的船迟了三个钟头。鱼汤结了一层薄薄的皮，我拿筷子挑开，又坐回窗边。</p>
+<p>小的时候，每逢停电，父亲就拿手电筒隔着院子跟我说话。三下，是我问他平安吗。两下，是他说，好着呢。后来他出海，把这套暗号写在一张旧船票背面，塞进了窗框的缝里。</p>
+<p>我摸到那张票。纸边已经软了。我把窗前的小灯按亮，按灭，一共三回。</p>
+<p>海上静了好一会儿。我开始想，是不是该给码头打个电话。就在手指碰到电话的那一刻，山影下亮了一下。</p>
+<p>也许是浪。我没敢动。</p>
+<p>又一下。</p>
+<p>我把晚饭又热了一遍。</p>
+<p><img loading="lazy" src="images/reply1.jpg" alt="海边的红屋与尚未出现的船" /></p>
+<h3>在 WangCai 留下可回看的原稿</h3>
+<p>从首页新建项目「回信」，新建画布「01 改编」。双击空白处添加「文本」，点「编辑」粘贴原文。另建三个文本节点，首行分别写「故事骨架」「分场剧本」「定稿」。把原稿留在最左边。每次定稿都把选中的版本复制到下一个节点，方便回查改写依据。</p>
+<p><a href="practice/replyKit.zip">下载跟剪包</a>，解压后将素材文件夹放进项目目录。里面有原稿、剧本、分镜表、六段无字幕镜头、音轨、字幕和合成命令。可以全程用现成素材跟剪。想自己生成画面的读者，在第 29 课替换其中一镜。</p>
+<p><strong>本课作业</strong>　把整篇小说缩成一句带悬念的话：等船的女儿向海面闪了三次灯，她能等到第二下回光吗？如果只能保留一句原文，先圈出「又一下」。删掉它，第一下究竟是浪还是回答，就没有了答案。</p>
+</article>
+<article id="adapt" hidden>
+<h1>从长篇章节提取人物、冲突和转折</h1>
+<p>长篇改编先选一段能独立看懂的事件。比如前一章写父女争吵，本章写等船，下一章写重逢。若这集只讲等船，前一章只带入「两人有暗号」，把争吵原因和码头重逢留给其他集。</p>
+<h3>第一次向 Agent 提问</h3>
+<p>在项目右侧打开 WangCai Agent，选择文本模型。复制下方指令，把末尾占位文字换成原文。长篇按章处理，每次带上已确认的人物表和上一章结尾。</p>
+<blockquote>
+<p>你是改编编辑。逐条提取人物、当下目标、障碍、主动选择、转折、结果。每项附一句原文证据。把原文事实和改编建议分开，缺少的事实标为未知。给出一条能在 24 秒内闭合的故事线，列出删去的支线及代价。只输出文字。原文如下：【粘贴原文】</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>《回信》的答案</th>
+<th>画面要交代什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>谁在等什么</td>
+<td>女儿等迟归的父亲</td>
+<td>岸上有家，海面空着</td>
+</tr>
+<tr>
+<td>她能做什么</td>
+<td>用灯发出约定的信号</td>
+<td>明确闪三下</td>
+</tr>
+<tr>
+<td>为什么还不能放心</td>
+<td>第一下可能是浪</td>
+<td>留出等第二下的时间</td>
+</tr>
+<tr>
+<td>哪一刻改变了她</td>
+<td>第二下亮起</td>
+<td>同一盏船灯再次亮起</td>
+</tr>
+<tr>
+<td>她怎样作答</td>
+<td>回去热饭</td>
+<td>窗灯常亮，字幕写热饭</td>
+</tr>
+</tbody>
+</table>
+<p><img loading="lazy" src="images/reply2.jpg" alt="旧船票被简化成能读清暗号的纸条" /></p>
+<h3>改编取舍要留下记录</h3>
+<ul>
+<li><strong>保留</strong>「三问两答」和热饭。前者让观众能自己解谜，后者让观众从一件家务看出她松了口气。</li>
+<li><strong>合并</strong>停电回忆和旧船票。用一张画有圆点的纸条讲清约定，省去童年演员与回忆场景。</li>
+<li><strong>新增</strong>女儿的小名「阿遥」、红屋和红旗船。把它们标成美术设定，后续各镜统一沿用。</li>
+<li><strong>删减</strong>电话和鱼汤特写。代价是焦虑更难表现，于是留四秒空海面，让观众跟她一起等。</li>
+</ul>
+<p><strong>换成长篇试做</strong>　每章留一行「章号｜起始状态｜选择｜后果｜下一章必须延续的事实」。把相邻两章的后果和起始状态对齐。上一章父亲还在海上，下一章若直接坐在饭桌前，中间就缺一个交代回来的镜头。</p>
+</article>
+<article id="screenplay" hidden>
+<h1>从一句梗概写到分场剧本</h1>
+<p>先写三句大纲：船迟了，女儿找出约定。她打灯，海面没有回应。两下回光传来，她转身热饭。接下来才决定每场怎么开头、怎么结束。</p>
+<h3>第二轮改写</h3>
+<blockquote>
+<p>把确认后的故事骨架改成三场、共 24 秒的动态插画剧本。每场写场号、内外景、地点、时间、画面动作、声音和字幕。女儿用第一人称。限定一间红屋、一张纸条、一艘红旗船。第三场才出现船。不要直接写“她焦虑”或“她释然”，用可见变化表现。结尾保留“我把晚饭又热了一遍”。故事骨架如下：【粘贴上课的一句话与取舍表】</p>
+</blockquote>
+<h3>《回信》分场定稿</h3>
+<p><strong>第一场 · 外景转内景 · 海边小屋 · 暮色 · 0–8 秒</strong></p>
+<p>△ 海的右侧是一间红屋，窗户暗着。海面上没有船。切到桌上的旧纸条，上排三个红点，下排两个红点。</p>
+<p>字幕「父亲的船，迟了三个钟头。」「我们约好，三下问，两下答。」</p>
+<p>声音：低音轻落，纸条出现时换一个音高。切出条件：观众来得及数完两排点。</p>
+<p><strong>第二场 · 外景 · 岸边与海面 · 8–16 秒</strong></p>
+<p>△ 窗灯亮灭三次。切到女儿望见的方向。这里只有移动的水纹，始终没有船。</p>
+<p>字幕「爸，平安吗？」「海上静了好一会儿。」</p>
+<p>声音：三次短音贴住亮灯的瞬间，第三次后让余音自然消失。切出条件：观众已经在等一个回答。</p>
+<p><strong>第三场 · 外景 · 近岸水面 · 16–24 秒</strong></p>
+<p>△ 红旗船进入画面。桅杆上的灯亮一下，熄灭，隔一拍再亮一下。切回全景，小船向右靠岸，屋里的灯持续亮着。</p>
+<p>字幕「一下。又一下。」「我把晚饭又热了一遍。」</p>
+<p>声音：两次较高的音符，最后叠入和弦。</p>
+<p><img loading="lazy" src="images/reply3.jpg" alt="窗灯是女儿在画面里的动作" /></p>
+<h3>改一遍给演员看的版本</h3>
+<p>初稿「她非常害怕，觉得父亲出事了」没有给演员动作。真人版可写成「第三次按灭灯后，她的手停在开关上。第一下回光时没松手。第二下亮起，她才放下手」。如果要加这个手部特写，从空镜划出两秒，重算时间。动态插画版保留完整空镜。</p>
+<p><strong>交稿检查</strong>　将三段字幕按正常速度读出。遇到读不完的句子，先删解释性词语。检查第二场是否提前出现船灯。如果有，把它移到下一场。</p>
+</article>
+<article id="shotPlan" hidden>
+<h1>把剧本拆成六张可执行分镜卡</h1>
+<p><a href="practice/replyShots.csv">下载可编辑分镜表</a></p>
+<p>一场可以有多镜。第二场先给窗灯，接着给海面，观众才能明白她在向哪里发信号。每次改变观看位置，都为新镜头写一个明确的任务。</p>
+<p><img loading="lazy" src="images/replyBoard.jpg" alt="六格按从左到右、从上到下阅读" /></p>
+<table>
+<thead>
+<tr>
+<th>镜号</th>
+<th>秒数</th>
+<th>画面与运动</th>
+<th>切走的依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S01</td>
+<td>0–4</td>
+<td>海岸远景，缓推</td>
+<td>观众看清空海与暗窗</td>
+</tr>
+<tr>
+<td>S02</td>
+<td>4–8</td>
+<td>纸条特写，缓推</td>
+<td>两排点都数得清</td>
+</tr>
+<tr>
+<td>S03</td>
+<td>8–12</td>
+<td>窗户近景，固定</td>
+<td>第三次光灭后再切</td>
+</tr>
+<tr>
+<td>S04</td>
+<td>12–16</td>
+<td>空海面，缓推</td>
+<td>等待感已经建立</td>
+</tr>
+<tr>
+<td>S05</td>
+<td>16–20</td>
+<td>船灯近景，船轻晃</td>
+<td>第二次光灭后再切</td>
+</tr>
+<tr>
+<td>S06</td>
+<td>20–24</td>
+<td>双主体全景，船向右</td>
+<td>灯光稳定，船仍在画内</td>
+</tr>
+</tbody>
+</table>
+<h3>在画布上搭一张能修改的分镜表</h3>
+<p>新建「02 分镜」画布。先建一张文本卡，按下方格式填写。右键「创建副本」五次，再逐张替换镜号、景别、动作和结束状态。每张卡右侧给图片和视频节点留空间。框选同一镜的节点打组，按两列三行排列。</p>
+<blockquote>
+<p>S03｜8–12 秒｜固定近景｜起幅：窗户暗，窗框完整入画。动作：灯亮三次，每次半秒。落幅：回到暗窗。下一镜：空海，无船。退回条件：闪了四次、相机移动、窗框变形。</p>
+</blockquote>
+<p><strong>先用纸面试剪</strong>　跟着秒表每四秒看下一格。遮住第二格再看一遍，会发现第五格很难读懂。若要缩到 20 秒，可以给第一、二、四、六镜各减一秒。第三和第五镜的信号节奏先保留，重新记录每次闪光的全片时间。</p>
+<p>真人拍摄时可把红屋和船换成基础形体，固定岸在右、船在左，按第 19–22 课的方法排机位。灯光次数单独记在拍摄表，白模负责确定位置和移动方向。</p>
+</article>
+<article id="keyframes" hidden>
+<h1>做定帧，让不同镜头看起来在同一片海</h1>
+<p>先完成 S01 和 S06。它们共享海岸线、山形和红屋，首尾能接上，再做局部近景。跟剪包里的六张 JPG 是画面参考，取自各镜第 0.75 秒，灯光镜头此时正亮着。</p>
+<p><img loading="lazy" src="images/reply6.jpg" alt="结尾的船从左向右靠近常亮的窗" /></p>
+<h3>一份全片共用的美术设定</h3>
+<blockquote>
+<p>16:9 横构图，纸张拼贴质感，靛蓝暮色，粉橙色地平线，左上方一轮浅黄圆月。海岸小屋始终在画面右边，深红木墙、三角屋顶、单扇方窗。船是深蓝剪影，单桅，一面向右的小红旗。暖黄色只强调月亮和信号灯。保持水平海平线。</p>
+</blockquote>
+<p>在 WangCai 中从文本卡右侧连到「图片生成」左侧。输入区确认引用，补上共用设定与下列一行。选择支持的横版比例，每次先出一张。用现成素材时，直接「上传」对应 JPG，跳过生成。</p>
+<ul>
+<li><strong>S01</strong>　空海占左侧三分之二，右侧屋窗暗着，无船。片名后期添加。</li>
+<li><strong>S02</strong>　木桌上的浅黄旧纸条，正俯拍，纸面留空。后期排上三点和两点，避免生成文字或数量出错。</li>
+<li><strong>S03</strong>　沿用 S01 的屋顶和窗框，裁近到窗户，保留暗窗底图。</li>
+<li><strong>S04</strong>　沿用 S01 左侧海面，画面里只见月光、远山和水纹。</li>
+<li><strong>S05</strong>　红旗船在画面中心，桅杆灯未亮，周围留出水面。</li>
+<li><strong>S06</strong>　用 S01 的全景构图，左侧加船，右侧窗户持续亮起。</li>
+</ul>
+<h3>如果主角需要露脸</h3>
+<p>先做人物设定卡，记录年龄段、发型、外套、惯用手和随身物。比如真人版阿遥「短发，深灰毛衣，右手按开关」。支持参考图时给相邻镜头使用同一张定妆图。把两张图并排放大，看发缝、袖口和按开关的手。若只错了袖口，只重做后一张，避免连带改动已通过的镜头。</p>
+<p><strong>验收</strong>　把 S01 和 S06 快速来回切换。窗框位置跳变时优先复用同一张背景。纸条必须上三下二。若已有图片里带片名或字幕，先确认后期是否还要叠字。</p>
+</article>
+<article id="animateShots" hidden>
+<h1>从定帧到视频，精确控制三问两答</h1>
+<p><a href="practice/rough.mp4">看无声粗剪 · 六镜顺接</a></p>
+<p>先播放上面的粗剪，盯住第 8–12 秒的窗灯和第 16–20 秒的船灯。样片用分层插画、逐帧亮灭和画面缩放制作。练习包中的六条 MP4 已完成运动，可以直接进入剪辑。</p>
+<h3>自己做一镜图生视频</h3>
+<ol>
+<li>先选 S04 练习。在画布上传空海面图，连接到「视频生成」，选择支持图片输入的模型。设 16:9、4 秒，若只有 5 秒可选，就留出一秒供后面截取。</li>
+<li>在输入框只写运动。核对参考图和费用后提交，完成后检查首帧、中间帧和尾帧。</li>
+</ol>
+<blockquote>
+<p>固定水平海平线，镜头用四秒极缓慢地向前推进。月光倒影随细小水纹轻轻移动。保持远山的轮廓和暮色。整段保持空海面，不出现船、人、灯光信号或切镜。</p>
+</blockquote>
+<ol start="3">
+<li>如果出现一艘船，先检查参考图。图是干净的，就把运动缩减为「固定机位，只有水纹轻动」。若画风仍漂移，用原图做缓推。保留两个版本，放到 S03 与 S05 之间比较。</li>
+</ol>
+<p><img loading="lazy" src="images/reply4.jpg" alt="第四镜特意不放船，让下一镜的回答有意义" /></p>
+<h3>数量关系到剧情时，用时间点控制</h3>
+<p>将不发光的窗户和船当作底图，在剪辑工具的上层叠暖黄色光点。亮时显示、灭时隐藏。船上下浮动时，光点要跟住桅杆。下表从各自片段开头计时，每秒 24 帧，每次亮 12 帧，结束帧不计入。</p>
+<table>
+<thead>
+<tr>
+<th>镜头</th>
+<th>镜内亮灯区间（秒）</th>
+<th>对应全片起亮时间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S03</td>
+<td>0.5–1、1.5–2、2.5–3</td>
+<td>8.5、9.5、10.5 秒</td>
+</tr>
+<tr>
+<td>S05</td>
+<td>0.5–1、2–2.5</td>
+<td>16.5、18 秒</td>
+</tr>
+</tbody>
+</table>
+<p><strong>跟剪时跳过叠灯</strong>　包里的 S03 和 S05 已经带灯。若用生成结果替换，先排除底图自带的闪烁。检查第五镜的两下之间有整整一秒暗场，别让转场盖住第二下。</p>
+</article>
+<article id="soundEdit" hidden>
+<h1>剪出等待感，给灯光配声音和字幕</h1>
+<p>解压<a href="practice/replyKit.zip">跟剪包</a>。新建「03 剪辑」画布，用「上传」导入 S01 到 S06 六条 MP4 和 score.wav。每镜 4 秒、96 帧。SRT 和 PNG 留在解压目录供合成使用。</p>
+<h3>先剪画面</h3>
+<p>打开「插件市场」检查 FFmpeg 工具是否可用。回到项目，在右侧 Agent 选择支持工具调用的文本模型。先让它核对素材，再执行合成。</p>
+<blockquote>
+<p>检查当前画布中 S01.mp4 至 S06.mp4 六个片段和 score.wav。按镜号列出实际时长、分辨率、帧率及是否有音轨。若缺文件或镜号重复，指出问题并停下。先只检查。</p>
+</blockquote>
+<blockquote>
+<p>使用现有六段视频，按 S01 至 S06 硬切串接，第一镜从零开始，不叠化、不变速。将 score.wav 从零秒同步铺满全片。用 FFmpeg 输出 1280×720、24 fps、H.264 与 AAC 的 replyMix.mp4，加入当前画布。保留原件，遇到同名文件先询问。不要生成新素材。</p>
+</blockquote>
+<h3>再听声音</h3>
+<p><img loading="lazy" src="images/reply5.jpg" alt="第一下船灯亮起时，高音与光点同时出现" /></p>
+<p>关掉画面，数三下较低的信号音和两下较高的回答。第 12–16 秒没有新音符。若你想加海浪，让它比信号音轻，尤其在第 18 秒给第二下留出空间。加旁白时用手机先试读一句，避开两次回光的起音。</p>
+<h3>最后上字幕</h3>
+<p>打开 reply.srt，每段包含序号、开始和结束时间、文字。第一句从 0.500 到 3.750 秒，之后每段平移 4 秒。每镜先留半秒给观众看画面。可以把 SRT 导入支持字幕的剪辑软件，再导出带字幕版。</p>
+<p>若使用跟剪包里的合成命令，字幕已由六张透明 PNG 叠入。修改 SRT 后要选用新版字幕轨或重新做对应 PNG。两种字幕同时启用会出现重影。</p>
+<p><strong>节奏实验</strong>　把 S04 从 4 秒缩到 2 秒。S05 起点变成第 14 秒，两次回答也应移到 14.5 和 16 秒。同步移动后两条字幕与后半段音轨，导出 22 秒版本。请朋友比较哪一版更像在等待。</p>
+</article>
+<article id="publishFilm" hidden>
+<h1>亲手合成成片，再把方法用到下一章</h1>
+<p><a href="practice/reply.mp4">对照成片 · 《回信》</a></p>
+<h3>用练习包复现这版成片</h3>
+<ol>
+<li><a href="practice/replyKit.zip">下载完整跟剪包</a>，解压后打开包含 shots.txt 的文件夹。检查其中的六行路径与 S01.mp4 到 S06.mp4 一一对应。</li>
+<li>电脑已安装带 libx264 的 FFmpeg 时，在该文件夹打开终端或 PowerShell。打开 render.txt，复制整行命令执行。它会读取六段原片、score.wav 和 title1.png 到 title6.png，生成 myReply.mp4。该命令直接从原片合成，避免对上一课的混音版重复加声音。</li>
+<li>将 myReply.mp4 上传到 WangCai 画布，在项目外也打开一次。核对总长 24 秒、1280×720、24 fps、576 帧，画面编码 H.264，声音编码 AAC。若使用自己的素材，先统一六段的编码、分辨率、帧率和时长再使用这份固定时间表。</li>
+</ol>
+<h3>三遍验收</h3>
+<table>
+<thead>
+<tr>
+<th>检查方式</th>
+<th>通过条件</th>
+<th>失败时回到哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>静音播放</td>
+<td>看懂三问两答，最后知道父亲要回家</td>
+<td>第 27 课改剧本，或第 29 课修纸条</td>
+</tr>
+<tr>
+<td>只听声音</td>
+<td>三次问、两次答，中间有等待</td>
+<td>第 31 课检查音轨起点</td>
+</tr>
+<tr>
+<td>手机全屏</td>
+<td>字幕清楚、无双层字，船向右靠岸</td>
+<td>第 30 课查运动，第 31 课查字幕</td>
+</tr>
+</tbody>
+</table>
+<p>把原稿、定稿、选用镜号、字幕、音轨和成片留在同一项目下分目录保存。给观众只发成片。交给下一位剪辑师时，附上可以重新合成的素材和分镜表。</p>
+<h3>换一章自己做</h3>
+<p>试改这个新情节：第二天，阿遥发现船票背面多了一行字，「今晚换你出海」。写出她接到任务前后的选择，再选一个新动作表达这个变化。比如第一镜让她把船票塞回窗框，最后一镜改为她带着船票上船。</p>
+<blockquote>
+<p>根据我提供的章节，先给出三条可以独立成片的故事线。每条写明主角的选择、观众最晚何时获得关键信息、最后一个可见动作。等我选定后再写分场剧本。最后输出镜号、秒数、起幅、动作、落幅、声音、字幕和连续性检查项，核算总时长。沿用上一集已经确认的设定。章节与设定如下：【粘贴内容】</p>
+</blockquote>
+<p>做完后问一位没读过原著的人「她最后决定做什么？」如果只能复述风景，回到分场剧本，把选择变成一个清晰的动作。</p>
 </article>
 <!-- end lessons -->
       <div id="turn"></div>
