@@ -107,7 +107,8 @@ const cardObserver = new IntersectionObserver(entries => {
   }
 });
 const covers = ["welcome", "menu", "flow", "audio", "range", "motion", "object", "monitor", "final", "installed",
-  "sequence", "closeup", "sound", "portrait", "coast", "route", "mix", "preview"];
+  "sequence", "closeup", "sound", "portrait", "coast", "route", "mix", "preview",
+  "fourShots", "arrival", "speakers", "lin", "exportFilm", "both"];
 const cards = articles.map((article, index) => {
   const label = number(index + 1);
   const title = article.querySelector("h1").textContent;
@@ -120,7 +121,7 @@ const cards = articles.map((article, index) => {
   const cover = covers[index];
   const src = cover === "coast" ? "practice/coast.jpg" : "images/" + cover + (cover === "sound" ? ".png" : ".jpg");
   card.innerHTML = '<div class="thumb"><img alt="" loading="lazy" src="' + src + '"><span>' +
-    (index < 10 ? "▶  视频实录" : "图文实操") + '</span></div><div class="meta">LESSON　' + label + '</div><h3></h3>';
+    (article.querySelector('a[href^="videos/"]') ? "▶  视频实录" : "图文实操") + '</span></div><div class="meta">LESSON　' + label + '</div><h3></h3>';
   card.querySelector("h3").textContent = title;
   $("#grid").append(card);
   cardObserver.observe(card);
@@ -130,7 +131,7 @@ const cards = articles.map((article, index) => {
 function filterCourses() {
   const term = search.value.toLowerCase().trim();
   cards.forEach((card, index) => {
-    const scope = index < 10 ? 1 : 2;
+    const scope = index < 10 ? 1 : index < 18 ? 2 : 3;
     card.hidden = (category !== 0 && category !== scope) || !articles[index].textContent.toLowerCase().includes(term);
   });
   $("#empty").hidden = cards.some(card => !card.hidden);
