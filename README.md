@@ -1,6 +1,8 @@
 ![灯塔来信 · 从空白画布到四秒有声短片](images/cover.jpg)
 
 # WangCai 桌面版入门
+[打开互动教程站](https://soapboss.github.io/WangCai-Videos-Tutorial/)　·　[继续学习进阶八课](advanced.md)　·　[双镜样片](practice/twoShots.mp4)　·　[竖屏样片](practice/portrait.mp4)
+
 
 海面渐暗，灯塔的光扫过水面，远处传来钟声。跟着这本练习册，你会把一句话写成分镜，在画布里整理素材，最后导出一段 **1280 × 720、4 秒、带声音** 的短片。
 

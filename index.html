@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101318">
+  <meta name="description" content="WangCai 创作学院 · 用 18 节图文课、10 段中文字幕实录和可下载素材，完成你的第一支有声短片。">
+  <title>灯塔来信 · WangCai 创作学院</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home" aria-label="WangCai 创作学院首页">
+      <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <path d="M3 9l6 19 9-14 7 14 8-23" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="17" cy="5" r="3" fill="currentColor"/>
+      </svg>WangCai<span>创作学院</span>
+    </a>
+    <nav><a href="#courses">课程目录</a><a href="#resources">练习素材</a>
+      <a class="github" href="https://github.com/soapboss/WangCai-Videos-Tutorial">GitHub ↗</a>
+    </nav>
+    <div id="progress"></div>
+  </header>
+  <main id="home">
+    <section id="hero" aria-label="样片轮播">
+      <video muted playsinline loop poster="practice/coast.jpg" src="practice/beacon.mp4" aria-hidden="true"></video>
+      <div class="intro">
+        <div class="kicker">WANGCAI　/　短片创作课</div>
+        <div aria-live="polite" id="feature">
+          <h1>灯塔来信</h1>
+          <p>从空白画布出发，亲手完成一支有声短片。</p>
+        </div>
+        <div class="actions">
+          <a class="primary" href="#start" id="begin">开始学习　<span>→</span></a>
+          <button id="watch"><i class="play"></i>观看样片</button>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="freeze" aria-label="暂停背景动画">Ⅱ</button>
+        <span id="slideNo">01</span><div id="dots"></div><span>03</span>
+        <a href="#courses" class="down">探索课程　↓</a>
+        <div class="arrows"><button id="prev" aria-label="上一部样片">←</button><button id="next" aria-label="下一部样片">→</button></div>
+      </div>
+    </section>
+    <section id="courses" class="wrap">
+      <div class="sectionHead"><h2>课程目录 <small>18</small></h2><a id="continueReading" hidden></a></div>
+      <div class="filters">
+        <button aria-pressed="true">全部</button><button aria-pressed="false">入门实录</button><button aria-pressed="false">进阶工作坊</button>
+        <input type="search" placeholder="搜索课程或操作" aria-label="搜索课程或操作">
+      </div>
+      <div id="grid"></div>
+      <p id="empty" hidden>没有匹配的课程，试试「画布」或「机位」。</p>
+    </section>
+    <section id="resources" class="wrap">
+      <div class="sectionHead"><h2>练习素材</h2><a href="https://github.com/soapboss/WangCai-Videos-Tutorial/archive/refs/heads/main.zip">整套下载 ↓</a></div>
+      <div id="files">
+        <a download href="practice/coast.jpg">灯塔插画 <small>JPG</small></a>
+        <a download href="practice/beacon.mp4">无声动画 <small>MP4</small></a>
+        <a download href="practice/bells.wav">钟声音轨 <small>WAV</small></a>
+        <a download href="practice/lighthouse.md">两镜技能 <small>MD</small></a>
+        <a download href="practice/final.mp4">有声原片 <small>MP4</small></a>
+        <a download href="practice/twoShots.mp4">双镜版 <small>MP4</small></a>
+        <a download href="practice/portrait.mp4">竖屏版 <small>MP4</small></a>
+        <a href="https://github.com/soapboss/WangCai-Pro-Max/releases/tag/v2.3.11">WangCai 客户端 <small>macOS ↗</small></a>
+      </div>
+    </section>
+  </main>
+  <main id="reader" hidden>
+    <aside><a href="#courses">←　返回课程目录</a><div id="outline"></div></aside>
+    <div class="page">
+      <div class="info"><a href="#courses">← 课程目录</a><span></span></div>
+      <!-- lessons -->
+<article id="start" hidden>
+<h1>第一次打开 WangCai</h1>
+<p><a href="videos/welcome.mp4">看实录 · 欢迎页与官方模型服务</a></p>
+<ol>
+<li>在 Mac 的「关于本机」确认使用 Apple 芯片。下载 <a href="https://github.com/soapboss/WangCai-Pro-Max/releases/download/v2.3.11/WangCai-2.3.11-macos-arm64.dmg">2.3.11 安装镜像</a>，打开 DMG，把 WangCai 拖到「应用程序」后启动。此版本采用临时签名，未经 Apple 公证。</li>
+<li>欢迎页右上方可换语言。持有授权码时，在本机输入并点「激活并开始」。只想熟悉画布，可以先点「稍后激活」。</li>
+<li>之后点右上角「未激活」或余额，也可从「设置 → 官方模型服务」进入。激活后点「刷新」，检查余额与可用模型。</li>
+</ol>
+<p><img loading="lazy" src="images/welcome.jpg" alt="欢迎页的语言、授权码和稍后激活入口" /></p>
+<details>
+<summary>授权码、额度兑换码和模型价格怎么看？</summary>
+<p>授权码用于激活设备。激活后，把额度兑换码填入「兑换码充值」并点「兑换」。模型按文本、图片和视频分组，右侧为参考价，横线表示未填写展示价。以实际结算为准。</p>
+<p>「退出授权」会弹出二次确认。确认后本机会回到激活页，再次激活需要新授权码。查看余额时点「刷新」即可。</p>
+<p><img loading="lazy" src="images/setup.jpg" alt="已激活状态和分组模型列表，金额仅为录制时示例" /></p>
+</details></article>
+<article id="canvas" hidden>
+<h1>给第一镜写一张分镜卡</h1>
+<p><a href="videos/project.mp4">看实录 · 从项目到文本节点</a></p>
+<p>在访达新建空文件夹「灯塔来信」。从首页点「新建项目」，选中这个文件夹并打开。项目是存放画布和媒体的工作目录，备份时复制整个目录。</p>
+<p><img loading="lazy" src="images/home.jpg" alt="首页项目区域的新建项目入口" /></p>
+<p>首次进入会有「画布1」。展开左上角画布列表，点加号，输入「海雾分镜」并回车。双击空白处或按 Tab，选「文本」。若右侧对话框挡住画布，先收起它。</p>
+<p><img loading="lazy" src="images/menu.jpg" alt="双击空白处，选择文本或其他节点" /></p>
+<p>选中文本节点，点卡片里的 <strong>编辑</strong>，写下下面三行。关闭编辑框后，卡片上应该能直接读到分镜。下方的模型输入框留给需要 AI 改写或续写的任务。</p>
+<blockquote>
+<p>第一镜 · 远景<br>
+蓝色暮光下，白塔立在画面右侧。<br>
+海面留白，暖黄灯光向左扫过。</p>
+</blockquote>
+<p><img loading="lazy" src="images/edit.jpg" alt="在文本节点内手写分镜" /></p>
+</article>
+<article id="image" hidden>
+<h1>把分镜接到图片生成节点</h1>
+<p><a href="videos/flow.mp4">看实录 · 连线、参数与打组</a></p>
+<ol>
+<li>在分镜右边双击空白处，选「图片生成」。</li>
+<li>从文本节点右侧的小圆点按住拖动，到图片节点左侧小圆点松开。选中图片节点，看下方输入区是否出现文字引用。</li>
+<li>在输入区补充画风，例如「纸张拼贴风，冷蓝色海面，灯光用暖黄，画面里不要文字」。选择图片模型，先设横版 <strong>16:9、1 张</strong>，尺寸按模型支持的选项选择。</li>
+<li>想自己出图时，核对费用后点向上箭头。等结果显示在节点内，检查塔是否在右侧、左边是否留出了光束移动的空间。想跟实录继续，就用下一课的练习图。</li>
+</ol>
+<p><img loading="lazy" src="images/flow.jpg" alt="文本输出连到图片输入，提示词下方可选模型和比例" /></p>
+<h3>将同一镜的节点放在一起</h3>
+<p>按 V，从空白处拖框选中两个节点，在浮动工具栏点「打组」。拖动组框移动整镜。要比较两种画风，选中节点后右键点「创建副本」，只改副本里的画风。多选后也可以用水平排列或垂直排列把节点排齐。</p>
+<p><img loading="lazy" src="images/organize.jpg" alt="分镜和图片放在同一组" /></p>
+</article>
+<article id="media" hidden>
+<h1>导入画面、视频和钟声</h1>
+<p><a href="videos/media.mp4">看实录 · 上传与素材库</a></p>
+<p>新建一张「灯光测试」画布。双击空白处选「上传」，依次放入以下三个文件。把图和视频并排，音频放在下方，给右边的 Agent 面板留出空间。</p>
+<table>
+<thead>
+<tr>
+<th>节点</th>
+<th>操作</th>
+<th>检查点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图片</td>
+<td>打开 coast.jpg，选中后放大预览</td>
+<td>灯塔完整，画面为横版</td>
+</tr>
+<tr>
+<td>视频</td>
+<td>打开 beacon.mp4，点播放，拖动进度条</td>
+<td>光束会移动，时长 4 秒</td>
+</tr>
+<tr>
+<td>音频</td>
+<td>打开 bells.wav，点波形左下角的播放键</td>
+<td>计时开始走，能听见钟声</td>
+</tr>
+</tbody>
+</table>
+<p><img loading="lazy" src="images/audio.jpg" alt="图片、视频、音频在不同节点中独立预览" /></p>
+<p>想另外做音效，可以从节点菜单选「音频生成」。若已配置可用的音频模型，输入「海边远处传来一声低沉的钟响，余音自然消散，无人声」，按模型支持的时长生成并试听。跟练时保留原钟声，方便对齐视频。</p>
+<h3>在另一张画布复用灯塔</h3>
+<p>选中图片，点上方「添加到素材库」，取名「灯塔远景.jpg」。保留扩展名，方便后续识别。打开画布左下角素材库，搜索「灯塔」，点眼睛图标确认画面。切换画布后，从素材库把缩略图拖到空白处即可。</p>
+<p><img loading="lazy" src="images/save.jpg" alt="给灯塔图片取一个可以搜到的名称" /></p>
+<details>
+<summary>核对预览画面</summary>
+<p><img loading="lazy" src="images/preview.jpg" alt="灯塔远景的素材预览" /></p>
+</details></article>
+<article id="trim" hidden>
+<h1>只留下光束扫过海面的两秒</h1>
+<p><a href="videos/trim.mp4">看实录 · 截取片段</a></p>
+<p>选中原视频，在工具栏点「截取片段」。把左侧橙色手柄拖到约 1 秒，右侧拖到约 3 秒。观察下方的开始、结束和时长。图中从 <strong>0.98 秒到 2.97 秒</strong>，片段长 <strong>1.99 秒</strong>。</p>
+<p><img loading="lazy" src="images/range.jpg" alt="橙色手柄之间是要保留的画面" /></p>
+<p>点「截取片段」确认，回到画布播放新增的视频节点。对比两个节点的时长，把原来的四秒视频留给第九课。若两个节点重叠，拖动标题分开。</p>
+</article>
+<article id="motion" hidden>
+<h1>用一张图控制视频起点</h1>
+<p><a href="videos/motion.mp4">看实录 · 图生视频参数</a></p>
+<p>从素材库拖出「灯塔远景.jpg」，右边新建「视频生成」。把图片的输出圆点拖到视频的输入圆点。看到输入区出现灯塔缩略图，再写动作要求。</p>
+<blockquote>
+<p>固定机位，灯光缓慢扫过海面。只让光束与水纹移动，保持塔身和山脊静止。</p>
+</blockquote>
+<p><img loading="lazy" src="images/motion.jpg" alt="视频节点引用了灯塔图，画幅与时长设为 16:9 和 4 秒" /></p>
+<p>选支持参考图的视频模型，展开参数，设 <strong>16:9、4 秒</strong>。若时长选项不同，选择模型支持的值，并在后续剪辑时统一时长。确认报价后可点箭头提交。播放结果时盯住塔尖，若塔身也在晃，先去掉「推近」「环绕」等镜头动作，再比较同一帧。</p>
+</article>
+<article id="stage" hidden>
+<h1>白模预演：先把塔放进镜头</h1>
+<p><a href="videos/stage.mp4">看实录 · 从空场景到动线</a></p>
+<p>想知道塔该占多大、从哪里入画，可以用简单形体先排一次。旧教程里的 3D 导演台练习，在当前界面从 <strong>白模预演</strong> 进入。</p>
+<ol>
+<li>新建「机位练习」画布，点「白模预演」，或在节点菜单选「白模预演TrumanMap」。点节点上的「打开场景编辑器」。</li>
+<li>左侧打开「素材」，在基础形体里选择圆台，放进场景代表塔身。选中它，向右拖斜箭头等比放大。按 F 聚焦，检查塔顶和底座是否都在视野内。</li>
+<li>做一次移动测试。选中圆台，点浮动栏「动线」或按 E，按住物体拖出短路线。打开下方演绎时间轴，观察物体轨道上的标记。</li>
+</ol>
+<p><img loading="lazy" src="images/object.jpg" alt="从基础形体中挑选圆台" /></p>
+<p><img loading="lazy" src="images/route.jpg" alt="圆台的移动路径和时间轴" /></p>
+<p>这里移动圆台是为了看清它什么时候出画。做固定灯塔镜头时，撤销这次移动，保留塔的位置，再调整机位。</p>
+</article>
+<article id="camera" hidden>
+<h1>从摄影机看一遍，再导出</h1>
+<p><a href="videos/camera.mp4">看实录 · 机位、监看与首尾帧</a></p>
+<p>在编辑视图里摆好构图，点时间轴上方「机位」添加摄影机。把播放头拖回起点，按空格播放或暂停。重点看右下方的监看窗口，那里显示摄影机实际取到的画面。</p>
+<p><img loading="lazy" src="images/monitor.jpg" alt="在时间轴上分别检查开头、中段和结尾的摄影机构图" /></p>
+<p>依次点时间尺的开头、中间和末尾。若塔在中途冲出画面，缩短动线或把机位拉远。要做第二镜，先调整观察角度，再添加机位，播放检查切换前后塔的方向。</p>
+<p>打开右上角导出菜单，选择输出范围。只想检查构图时，保留每镜首帧、尾帧，取消分镜视频。要查看连续动作时，勾选视频并选择输出分辨率。点「导出到画布」，让编辑器保持可见，等待完成。</p>
+<p><img loading="lazy" src="images/export.jpg" alt="导出范围与输出内容" /></p>
+<p>关闭编辑器，按 ⌘0 适应画布。本次实录导出了第 1 镜首帧、尾帧和整场表演说明。把两张图放在一起，就能看出移动前后的构图差异。</p>
+<p><img loading="lazy" src="images/back.jpg" alt="导出的首尾帧与整场表演说明" /></p>
+</article>
+<article id="mix" hidden>
+<h1>让 Agent 给四秒动画配上钟声</h1>
+<p><a href="videos/agent.mp4">看实录 · 从两镜计划到有声成片</a>　·　<a href="practice/final.mp4">下载成片对照</a></p>
+<p>回到「灯光测试」，打开右侧 WangCai Agent。先从输入框下方选可用的文本模型。点书本可以查看技能，输入 <code>/</code> 也能查找命令。需要 Agent 使用画布时，从目标项目内发起对话。</p>
+<p><img loading="lazy" src="images/models.jpg" alt="右侧对话面板中的模型列表" /></p>
+<p><strong>第一轮，只讨论镜头。</strong> 复制下面这段话，等 Agent 给出方案。</p>
+<blockquote>
+<p>给《灯塔来信》设计两个镜头，共四秒。海雾、灯光和钟声。每镜一行，标注时长，只给方案，先不要调用工具或生成素材。</p>
+</blockquote>
+<p>检查两镜的秒数相加是否为 4 秒，第二镜的光线方向能否接上第一镜。若它一次写了三个动作，可以追问「每镜只保留一个动作，第二镜从光束离开塔身开始」。</p>
+<p><strong>第二轮，用现成文件做声音合成。</strong> 这次用单条四秒动画练同步，前面的分镜方案留给下一版拍摄。确认画布上原视频和音频都在，打开「插件市场 → FFmpeg」检查工具可用，然后在同一对话中发送下面的指令。</p>
+<blockquote>
+<p>只用当前画布已有的四秒原视频 beacon.mp4 和 bells.wav，从零秒同步合成四秒有声视频。请用 FFmpeg 导出项目内的 final.mp4，添加到当前画布，保留原节点。不要调用生成模型联网制作素材。如果已有同名输出，请先问我。完成后只回复时长和文件名。</p>
+</blockquote>
+<p><img loading="lazy" src="images/mix.jpg" alt="在同一对话确认素材名、时长、输出位置和保留原件的要求" /></p>
+<p>工具完成后，把新增节点拖到右下角，播放检查声音。打开项目目录里的成片再听一遍。本例视频为 H.264，音轨为 AAC，全长 4 秒。</p>
+<p><img loading="lazy" src="images/final.jpg" alt="原素材与新生成的有声视频" /></p>
+</article>
+<article id="plugins" hidden>
+<h1>把两镜练习变成可复用的技能</h1>
+<p><a href="videos/plugins.mp4">看实录 · 安装与调用技能</a>　·　<a href="practice/lighthouse.md">查看技能原文</a></p>
+<ol>
+<li>首页左侧打开「插件市场」，进入「已安装」，点「安装插件」。在解压后的 practice 文件夹里选 <strong>lighthouse.md</strong>。单独下载时用 GitHub 的 Download raw file，保留文件扩展名。</li>
+<li>筛选「技能」，找到「灯塔两镜练习」，确认开关已打开。卡片上也可以停用或卸载技能。</li>
+<li>进入项目，在 Agent 输入框输入 <code>/lighthouse</code>，从建议中点选「灯塔两镜练习」。接着输入「海雾里的灯塔，钟声响起」，选好文本模型再发送。</li>
+<li>读一遍回复，检查是否包含两段时间范围、动作、声音和连续性提示。第二次把主题换成「雨夜车站，远处有汽笛」，比较同一套分镜要求如何适配新场景。</li>
+</ol>
+<p><img loading="lazy" src="images/installed.jpg" alt="技能筛选结果中的灯塔两镜练习" /></p>
+<p><img loading="lazy" src="images/filter.jpg" alt="输入斜杠与英文名称，从建议里选技能" /></p>
+<h3>常用操作速查</h3>
+<table>
+<thead>
+<tr>
+<th>想做什么</th>
+<th>macOS 默认操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新建节点</td>
+<td>双击空白处或 Tab</td>
+</tr>
+<tr>
+<td>平移、切回选择</td>
+<td>按住空格拖动，或 H 切到抓手，V 返回选择</td>
+</tr>
+<tr>
+<td>放大、缩小、找回全部节点</td>
+<td>⌘ + 加号、⌘ + 减号、⌘0</td>
+</tr>
+<tr>
+<td>复制节点</td>
+<td>按住 Option 拖动节点，或右键创建副本</td>
+</tr>
+<tr>
+<td>打组、解组</td>
+<td>⌘G、⇧⌘G</td>
+</tr>
+<tr>
+<td>删除、撤销、重做</td>
+<td>选中后按退格键、⌘Z、⇧⌘Z</td>
+</tr>
+<tr>
+<td>查找节点、整理画布</td>
+<td>⌘F、Option + Shift + F</td>
+</tr>
+</tbody>
+</table>
+<details>
+<summary>自定义快捷键和常见问题</summary>
+<p>打开「设置 → 快捷键设置」查看当前绑定。若按键只输入了字母，先退出文本编辑，再点画布空白处。</p>
+<p><img loading="lazy" src="images/keys.jpg" alt="快捷键设置面板" /></p>
+<p><strong>找不到模型</strong>　点右上角额度，检查激活状态并刷新。文本、图片和视频分别在对应的节点里选择。</p>
+<p><strong>节点连好了却没用到图</strong>　检查视频输入区有没有参考图缩略图，并确认当前模型支持图生视频。只有文字描述时，先接入图片输出。</p>
+<p><strong>导出后找不到节点</strong>　切回发起导出的画布，按 ⌘0。若只看到图片，重新打开场景导出菜单，核对是否勾选了视频。</p>
+<p><strong>合成只有两秒或没有声音</strong>　先单独播放原视频和音轨。确认用的是四秒原片，检查播放器静音状态，再让 Agent 核对输出音轨和时长。</p>
+</details></article>
+<article id="story" hidden>
+<h1>用四格画面拆解节奏</h1>
+<p><img loading="lazy" src="images/sequence.jpg" alt="从左上到右下，每秒取一帧" /></p>
+<p>先遮住下排，观察前两格。海面占画面下部，塔在右边，光束上下扫动。再看下排，远山和海面几乎消失，只留下发光的塔顶。观众的注意力从「这是哪里」转到「光从哪里来」。</p>
+<h3>在画布上写出时间表</h3>
+<p>双击空白处新建两个文本节点，把下面两行分别放入卡片。按时间从左到右排列，再在两张卡片下方各放一张参考图。</p>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>构图与动作</th>
+<th>声音</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–2 秒</td>
+<td>远景。塔在右侧，光扫向海面</td>
+<td>远处的钟声建立距离感</td>
+</tr>
+<tr>
+<td>2–4 秒</td>
+<td>切到塔顶，光束继续向左照</td>
+<td>保留余音，让声音跨过剪切点</td>
+</tr>
+</tbody>
+</table>
+<p>下载 <a href="practice/coast.jpg">远景</a> 和 <a href="images/closeup.jpg">近景</a>。选中同一镜的文图，按 ⌘G 成组。缩小画布，试着只看两张图复述故事。若两镜看起来几乎一样，第二镜可以再收紧景别。</p>
+<p><strong>再试一次</strong>　把两个组对调，先让观众看见灯，再揭示海岸。用一句话写下先后顺序改变了什么。</p>
+</article>
+<article id="cut" hidden>
+<h1>把一个长镜头剪成两镜</h1>
+<p><a href="practice/twoShots.mp4">播放双镜样片</a></p>
+<p>从第九课的有声原片开始。本次只改第二段的取景范围。原片每秒 24 帧，第 48 帧处刚好经过两秒，适合做一次干净的硬切。</p>
+<ol>
+<li>在视频工具栏选「截取片段」，输入 0 到 2 秒，确认后保留新节点。回到原片，再截取 2 到 4 秒。</li>
+<li>左右摆放两个片段。拖到第一段末尾和第二段开头，确认光束方向相接。此时两段景别仍相同。</li>
+<li>若要复现示例，在项目内保留一份名为 final.mp4 的原片。让 Agent 从原片精确裁切，避开二次剪辑带来的时间误差。先确认同名输出不存在。</li>
+</ol>
+<blockquote>
+<p>请用本地 FFmpeg 读取项目里的 final.mp4。前两秒保持全景，后两秒取左上角坐标 (608,24)、宽 640 高 360 的区域，放大到 1280×720。两段硬切拼接，保留原片完整音轨，输出 twoShots.mp4 并添加到画布。保留原件，遇到同名输出先询问。</p>
+</blockquote>
+<p><img loading="lazy" src="images/closeup.jpg" alt="第二镜裁切后的取景范围" /></p>
+<p><strong>验收</strong>　播放到 2 秒，塔顶应突然变大，钟声继续衰减。若第二秒钟声重新起头，检查是否给两段各放了一次完整音轨。放大局部会损失细节，正式制作时可用更高分辨率的原画。</p>
+</article>
+<article id="sound" hidden>
+<h1>提取钟声与分离音视频</h1>
+<p><img loading="lazy" src="images/sound.png" alt="四秒原片的声音波形，波峰代表声音突然增强" /></p>
+<p>把有声原片和无声动画放在同一画布。先单独播放 final.mp4，听到钟声再操作。beacon.mp4 只有视频轨，可留作静音对照。</p>
+<h3>只想复用声音</h3>
+<p>选中有声原片，在顶部工具栏点「提取声音」并确认。新音频节点出现后，暂停原视频，单独试听音频。把音频放到另一段素材下方，比较第一次钟响和画面动作是否对齐。</p>
+<h3>想换一条音轨</h3>
+<p>重新选中原片，点「分离音视频」。画布会新增静音视频和音频两个节点。把这两个节点成组，保留原片作为对照。用第九课的方法把静音视频和新的音效从零秒合成。</p>
+<blockquote>
+<p>请检查当前画布选中视频的音轨数量、采样率和时长，只报告结果，先不转换文件。</p>
+</blockquote>
+<p><strong>听到重音怎么办</strong>　先停掉所有预览，只播放导出的成片。若仍有两次紧挨的钟声，确认合成输入使用了静音视频。需要保留环境声时，再单独决定两条音轨的音量。</p>
+</article>
+<article id="vertical" hidden>
+<h1>横版转竖版，给光束留出空间</h1>
+<p><a href="practice/portrait.mp4">播放竖屏样片</a></p>
+<p>横版原片宽 1280、高 720。若默认从中央裁出约 404 像素宽的画面，右边界约在 842，塔身却从约 865 开始。于是最重要的主体会消失。</p>
+<p><img loading="lazy" src="images/portrait.jpg" alt="竖屏版保留了完整塔顶和左侧的一段光束" /></p>
+<ol>
+<li>暂停在塔和光束都清楚的一帧。先决定必须保留的元素，本例选塔顶、底座和左侧一段光束。</li>
+<li>把取景区左边移到 688，右边到 1092。塔的中心在新画幅约六成处，左侧还能看到光的方向。</li>
+<li>在项目中使用下面的指令，或直接对照随课样片。这里为适配偶数像素采用 404 像素近似裁切，再缩放到标准 9:16。</li>
+</ol>
+<blockquote>
+<p>用 FFmpeg 将 final.mp4 从 x=688、y=0 开始裁出 404×720，缩放为 540×960，设置方形像素，保留四秒音轨，另存 portrait.mp4。原文件不要改动。</p>
+</blockquote>
+<p><strong>手机检查</strong>　全屏看开头、中间和结尾。若准备加字幕，先截一张图在底部试排两行文字，确认没有遮住主体。横向移动的主体需要逐段检查取景位置。</p>
+</article>
+<article id="prompt" hidden>
+<h1>用对照实验改进视频提示词</h1>
+<p><img loading="lazy" src="images/motion.jpg" alt="视频节点的参考图和参数区" /></p>
+<p>这次只判断「塔身能否保持静止」。将同一张灯塔图接到两个视频生成节点。可以右键创建副本，再分别检查输入区的缩略图。固定模型、比例、时长和分辨率，若界面支持随机种子，也设成相同值。</p>
+<h3>A 组 · 只描述动作</h3>
+<blockquote>
+<p>海面有细小波纹，灯塔的光从上方向下方缓慢扫过，四秒完成一次。</p>
+</blockquote>
+<h3>B 组 · 明确静止范围</h3>
+<blockquote>
+<p>海面有细小波纹，灯塔的光从上方向下方缓慢扫过，四秒完成一次。固定机位，塔顶和山脊的位置保持不变。</p>
+</blockquote>
+<p>提交前分别核对费用。只练观察时，可用原动画和双镜样片代替两次生成，标出哪一段发生了构图变化。</p>
+<table>
+<thead>
+<tr>
+<th>暂停位置</th>
+<th>看哪里</th>
+<th>怎样记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开头</td>
+<td>塔尖相对画框的位置</td>
+<td>记下离顶边大致距离</td>
+</tr>
+<tr>
+<td>2 秒</td>
+<td>山脊和塔身是否同时变大</td>
+<td>同时变大可能是机位推进</td>
+</tr>
+<tr>
+<td>结尾</td>
+<td>光束方向与窗户数量</td>
+<td>分开记录运动变化和造型变化</td>
+</tr>
+</tbody>
+</table>
+<p>把观察写进各自的文本卡。若两次结果差异很大，再复测同一组，避免把随机变化当成某个词的效果。</p>
+</article>
+<article id="shots" hidden>
+<h1>用白模检查切镜方向</h1>
+<p><img loading="lazy" src="images/monitor.jpg" alt="监看窗和场景时间轴" /></p>
+<p>先完成第七课的圆台场景。将圆台当作灯塔，另放一个小方块代表船。目标是从远景切到近景后，船仍向同一方向航行。</p>
+<ol>
+<li><strong>建立方向。</strong> 在俯视角下给船画一条从左到右的短动线。选一个能同时看清船与塔的机位，回到开头播放，记下船从监看画面的哪一侧进入。</li>
+<li><strong>改变景别。</strong> 暂停在船接近塔的时刻。把观察点移近船，留在航线的同一侧，添加第二个机位。检查时间轴上的镜头顺序和切换位置。</li>
+<li><strong>找出跳变。</strong> 从切点之前开始播放。若上一镜船向右走，下一镜突然向左，先看第二台摄影机是否跨到了航线另一边。把机位移回原侧，再录一次对照。</li>
+<li><strong>留下证据。</strong> 导出每镜首尾帧到画布，把第一镜尾帧与第二镜首帧并排。分别标注船头方向和塔的位置。</li>
+</ol>
+<p><strong>挑战</strong>　有意把第二台摄影机放到航线另一侧，再加入一个船头正对镜头的过渡镜头。看一遍连续播放，判断观众能否理解转向。</p>
+</article>
+<article id="resume" hidden>
+<h1>让 Agent 接手已有画布</h1>
+<p><img loading="lazy" src="images/mix.jpg" alt="在现有画布中核对输入和输出" /></p>
+<p>长任务中断后，画布上可能已有部分结果。先回到目标画布，按 ⌘0 查看全局，用 ⌘F 找到原片。以下三轮可以分别发送，每轮检查完成再继续。</p>
+<h3>第一步 · 盘点</h3>
+<blockquote>
+<p>只读取当前画布。列出所有视频和音频节点的名称、可确认的文件名和时长。看不到的字段标记未知。不要修改节点，不要生成素材。</p>
+</blockquote>
+<h3>第二步 · 划定范围</h3>
+<blockquote>
+<p>目标是得到四秒有声横版。先检查是否已有符合要求的成片。如果有，告诉我如何找到它并停止。如果没有，只列出要使用的两个输入和计划写入的文件名，等我确认。</p>
+</blockquote>
+<h3>第三步 · 只执行缺少的步骤</h3>
+<blockquote>
+<p>按刚才确认的输入，用 FFmpeg 完成一次合成。若目标文件已存在就停止。保留所有现有节点和连线。完成后核对文件时长、视频尺寸、音轨数量和新增节点名。</p>
+</blockquote>
+<p>切换模型后，可以先让它复述「输入、输出、禁止覆盖的文件」。需要判断画面内容时，选支持视觉输入的模型。若只能读取文件名，就把需要保留的构图写成文字。</p>
+<p><strong>验收</strong>　把执行前后的节点列表对照一次。若文件已生成但画布上缺少节点，双击空白处选「上传」导入已有文件，即可继续。</p>
+</article>
+<article id="delivery" hidden>
+<h1>交付前做一次独立验收</h1>
+<p><img loading="lazy" src="images/final.jpg" alt="保留原素材与输出节点，便于复核" /></p>
+<p>为交付单独建一个文件夹。把要给观众的成片复制进去，再复制完整项目目录作可编辑备份。两者分开放，收件人只需播放时就发成片。</p>
+<table>
+<thead>
+<tr>
+<th>样片</th>
+<th>尺寸</th>
+<th>播放时应看到或听到什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="practice/final.mp4">原片</a></td>
+<td>1280 × 720</td>
+<td>四秒连续远景，有钟声</td>
+</tr>
+<tr>
+<td><a href="practice/twoShots.mp4">双镜版</a></td>
+<td>1280 × 720</td>
+<td>两秒处硬切，余音不断</td>
+</tr>
+<tr>
+<td><a href="practice/portrait.mp4">竖屏版</a></td>
+<td>540 × 960</td>
+<td>塔顶完整，无左右黑边</td>
+</tr>
+</tbody>
+</table>
+<h3>在项目外检查</h3>
+<ol>
+<li>用访达打开交付目录，在 QuickTime 中播放复制件。按 ⌘I 显示影片检查器，核对分辨率、编码和时长。</li>
+<li>先静音看一遍，找出意外黑帧和不自然的跳切。再戴耳机听一遍，检查首尾、重音和突然中断的余音。</li>
+<li>把竖版发送到自己的手机全屏查看。用文件传输保留原画质，留意消息应用二次压缩后的差异。</li>
+<li>将备份目录复制到另一个位置，从「新建项目」入口打开已有目录。逐张画布查看图片、播放视频，检查外部素材是否也随备份带走。</li>
+</ol>
+<p><strong>完成标准</strong>　让另一位观看者只拿到文件和一句交付说明，就能找到正确画幅并完整播放。可参考「横版用于电脑，竖版用于手机，两个版本均为四秒，含钟声」。</p>
+</article>
+<!-- end lessons -->
+      <div id="turn"></div>
+    </div>
+  </main>
+  <footer><span>WangCai　/　创作学院</span><a href="#home">回到首页 ↑</a></footer>
+  <dialog aria-label="媒体预览"><button aria-label="关闭预览">×</button><div></div></dialog>
+  <noscript><a href="https://github.com/soapboss/WangCai-Videos-Tutorial">阅读 GitHub 图文版</a></noscript>
+</body>
+</html>
