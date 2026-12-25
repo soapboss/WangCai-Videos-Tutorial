@@ -1,4 +1,15 @@
 const $ = selector => document.querySelector(selector);
+const clientMenu = $("#clientMenu");
+document.addEventListener("click", event => {
+  if (!clientMenu.contains(event.target) || event.target.closest("a")) clientMenu.open = false;
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && clientMenu.open) {
+    clientMenu.open = false;
+    clientMenu.querySelector("summary").focus();
+  }
+});
+
 const home = $("#home");
 const reader = $("#reader");
 const dialog = $("dialog");

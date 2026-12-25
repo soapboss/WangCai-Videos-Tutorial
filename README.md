@@ -6,7 +6,7 @@
 
 海面渐暗，灯塔的光扫过水面，远处传来钟声。跟着这本练习册，你会把一句话写成分镜，在画布里整理素材，最后导出一段 **1280 × 720、4 秒、带声音** 的短片。
 
-[先看成片](practice/final.mp4)　·　[下载整套教程和素材](https://github.com/soapboss/WangCai-Videos-Tutorial/archive/refs/heads/main.zip)　·　[下载客户端](https://github.com/soapboss/WangCai-Pro-Max/releases/tag/v2.3.11)
+[先看成片](practice/final.mp4)　·　[下载整套教程和素材](https://github.com/soapboss/WangCai-Videos-Tutorial/archive/refs/heads/main.zip)　·　[下载客户端](https://github.com/soapboss/WangCai-Pro-Max/releases/latest)
 
 **第一次用**，从第一课开始。**只想合成视频**，新建项目后直接做第四课和第九课。**想练运镜**，从第七课搭好场景，再到第八课检查机位。
 
@@ -47,7 +47,7 @@
 
 [看实录 · 欢迎页与官方模型服务](videos/welcome.mp4)
 
-1. 在 Mac 的「关于本机」确认使用 Apple 芯片。下载 [2.3.11 安装镜像](https://github.com/soapboss/WangCai-Pro-Max/releases/download/v2.3.11/WangCai-2.3.11-macos-arm64.dmg)，打开 DMG，把 WangCai 拖到「应用程序」后启动。此版本采用临时签名，未经 Apple 公证。
+1. 前往 [GitHub 最新正式版](https://github.com/soapboss/WangCai-Pro-Max/releases/latest)，在 Assets 中选择安装包。Windows x64 下载 Setup.exe 并运行。Apple 芯片 Mac 下载 macos-arm64.dmg，打开后把 WangCai 拖到「应用程序」。安装提示以发布页说明为准。
 2. 欢迎页右上方可换语言。持有授权码时，在本机输入并点「激活并开始」。只想熟悉画布，可以先点「稍后激活」。
 3. 之后点右上角「未激活」或余额，也可从「设置 → 官方模型服务」进入。激活后点「刷新」，检查余额与可用模型。
 
