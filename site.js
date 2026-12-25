@@ -10,10 +10,10 @@ const filters = Array.from(document.querySelectorAll(".filters button"));
 const search = $("input");
 const number = value => String(value).padStart(2, "0");
 const features = [
-  ["灯塔来信", "从空白画布出发，亲手完成一支有声短片。", "final", "start", "coast"],
+  ["回信", "把一篇微小说改成六个镜头，剪出 24 秒有声短片。", "reply", "novel", "reply6"],
   ["一景两镜", "在第二秒切入近景，让钟声跨过剪切点。", "twoShots", "cut", "closeup"],
   ["竖屏取景", "把横版短片装进手机屏幕，为光束保留空间。", "portrait", "vertical", "portrait"],
-  ["回信", "把一篇微小说改成六个镜头，剪出 24 秒有声短片。", "reply", "novel", "reply6"]
+  ["灯塔来信", "从空白画布出发，亲手完成一支有声短片。", "final", "start", "final"]
 ];
 let slide = 0;
 let current = -1;
@@ -253,7 +253,7 @@ function route() {
     lastRead = article.id;
     try { localStorage.setItem("wangcaiLesson", lastRead) } catch {}
   } else {
-    document.title = "灯塔来信 · WangCai 创作学院";
+    document.title = "回信 · WangCai 创作学院";
     const saved = articles.findIndex(item => item.id === lastRead);
     if (saved >= 0) {
       $("#continueReading").hidden = false;
