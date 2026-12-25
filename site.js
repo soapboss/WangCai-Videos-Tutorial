@@ -32,7 +32,8 @@ function reveal(element, x = 0, y = 24) {
 
 function syncMotion() {
   const playing = !paused && !home.hidden && !dialog.open && hero.getBoundingClientRect().bottom > 0;
-  if (playing) {
+  hero.classList.toggle("moving", playing);
+  if (playing && slide !== 0) {
     backdrop.play().catch(error => {
       if (error.name === "NotAllowedError") {
         paused = true;
@@ -52,20 +53,44 @@ function feature(index) {
   $("#feature p").textContent = description;
   $("#begin").hash = lesson;
   $("#slideNo").textContent = number(slide + 1);
-  backdrop.poster = slide === 0 ? "practice/coast.jpg" : "images/" + poster + ".jpg";
-  backdrop.muted = true;
-  backdrop.src = "practice/" + (slide === 0 ? "beacon" : file) + ".mp4";
+  hero.style.setProperty("--step", (slide + 1) / features.length);
+  $(".scene img").hidden = slide !== 0;
+  backdrop.hidden = slide === 0;
+  if (slide !== 0) {
+    backdrop.poster = "images/" + poster + ".jpg";
+    backdrop.muted = true;
+    backdrop.src = "practice/" + file + ".mp4";
+  }
   Array.from($("#dots").children).forEach((dot, i) => dot.setAttribute("aria-pressed", i === slide));
   reveal($("#feature"), 28, 0);
-  reveal(backdrop, 0, 0);
+  reveal($(".scene"), 0, 0);
+  if (!reduced.matches) {
+    $("#feature h1").animate([
+      { clipPath: "inset(0 100% 0 0)" },
+      { clipPath: "inset(0)" }
+    ], { duration: 780, easing: "ease-out" });
+  }
   syncMotion();
 }
 features.forEach(([title], index) => {
   const dot = document.createElement("button");
   dot.setAttribute("aria-label", title);
+  const thumbnail = new Image();
+  thumbnail.alt = "";
+  thumbnail.src = index === 0 ? "images/shore.webp" : "images/" + features[index][4] + ".jpg";
+  dot.append(thumbnail);
   dot.onclick = () => feature(index);
   $("#dots").append(dot);
 });
+const embers = $(".embers");
+for (let i = 0; i < 38; i++) {
+  const spark = document.createElement("i");
+  spark.style.left = Math.random() * 100 + "%";
+  spark.style.top = Math.random() * 100 + "%";
+  spark.style.animationDelay = -Math.random() * 12 + "s";
+  spark.style.animationDuration = 5 + Math.random() * 8 + "s";
+  embers.append(spark);
+}
 $("#prev").onclick = () => feature(slide - 1);
 $("#next").onclick = () => feature(slide + 1);
 $("#freeze").onclick = () => {
