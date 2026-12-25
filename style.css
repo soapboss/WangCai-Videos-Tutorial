@@ -112,7 +112,7 @@ input { margin-left: auto; background: #191d24; width: 238px }
 #files small::after { content: " ↓"; color: var(--gold) }
 #files a:last-child small::after { content: none }
 footer { padding: 32px var(--edge); color: #a8b3c6; font-size: 14px; border-top: 1px solid var(--line) }
-#reader { margin: 0 auto; max-width: 1280px; padding: calc(var(--bar) + 36px) 5vw 70px; display: grid; grid-template-columns: 248px minmax(0,800px); gap: 5vw }
+#reader { overflow-x: clip; margin: 0 auto; max-width: 1280px; padding: calc(var(--bar) + 36px) 5vw 70px; display: grid; grid-template-columns: 248px minmax(0,800px); gap: 5vw }
 aside { position: sticky; top: calc(var(--bar) + 28px); max-height: calc(100svh - var(--bar) - 56px); overflow-y: auto; scrollbar-width: thin; align-self: start; font-size: 14px }
 aside > a { display: block; margin: 0 10px 20px }
 #outline a { display: block; padding: 10px; line-height: 1.6; border-radius: 8px; color: #aeb7c8 }
@@ -125,6 +125,7 @@ article p, article li, details, article video, article table { margin: 16px 0 }
 article a { color: var(--gold); text-decoration: underline; text-underline-offset: 5px }
 article img, article video, article audio { display: block; width: 100%; max-height: 70svh; object-fit: contain; border-radius: 14px; background: #080b12 }
 article img { cursor: zoom-in }
+article pre { padding: 16px; background: #1c212b; border-radius: 10px; white-space: pre-wrap; font-size: .88em }
 article table { font-size: .92em; text-align: left; border-collapse: collapse; width: 100% }
 article td, article th { padding: 12px; border: 1px solid var(--line) }
 article ol, article ul { padding-left: 1.5em }

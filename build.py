@@ -5,7 +5,7 @@ from markdown_it import MarkdownIt
 
 parser = MarkdownIt().enable("table")
 articles = []
-for source in ("README.md", "advanced.md", "liveAction.md", "novel.md"):
+for source in ("README.md", "advanced.md", "liveAction.md", "novel.md", "mcp.md"):
     content = Path(source).read_text(encoding="utf-8")
     sections = re.split(r'<a id="(\w+)"></a>', content)
     for key, body in zip(sections[1::2], sections[2::2]):

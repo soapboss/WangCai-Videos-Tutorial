@@ -110,7 +110,8 @@ const cardObserver = new IntersectionObserver(entries => {
 const covers = ["welcome", "menu", "flow", "audio", "range", "motion", "object", "monitor", "final", "installed",
   "sequence", "closeup", "sound", "portrait", "coast", "route", "mix", "preview",
   "fourShots", "arrival", "speakers", "lin", "exportFilm", "both",
-  "reply1", "reply2", "reply3", "replyBoard", "reply6", "reply4", "reply5", "reply6"];
+  "reply1", "reply2", "reply3", "replyBoard", "reply6", "reply4", "reply5", "reply6",
+  "mcpSetup", "mcpProject", "mcpCanvas", "reply4"];
 const cards = articles.map((article, index) => {
   const label = number(index + 1);
   const title = article.querySelector("h1").textContent;
@@ -133,7 +134,7 @@ const cards = articles.map((article, index) => {
 function filterCourses() {
   const term = search.value.toLowerCase().trim();
   cards.forEach((card, index) => {
-    const scope = [10, 18, 24, articles.length].findIndex(end => index < end) + 1;
+    const scope = [10, 18, 24, 32, articles.length].findIndex(end => index < end) + 1;
     card.hidden = (category !== 0 && category !== scope) || !articles[index].textContent.toLowerCase().includes(term);
   });
   $("#empty").hidden = cards.some(card => !card.hidden);
